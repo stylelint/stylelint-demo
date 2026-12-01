@@ -95,24 +95,24 @@
     "modern-monaco": "^0.4.2"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
+    "@playwright/test": "^1.65.1",
     "@stylelint/prettier-config": "^4.1.0",
-    "@stylelint/remark-preset": "^5.1.2",
-    "@types/node": "^24.19.2",
-    "eslint": "^10.13.0",
+    "@stylelint/remark-preset": "^6.0.0",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
     "eslint-config-stylelint": "^28.0.0",
-    "globals": "^17.13.0",
-    "lint-staged": "^17.6.0",
+    "globals": "^17.14.0",
+    "lint-staged": "^17.6.2",
     "npm-run-all": "^4.1.5",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "remark-cli": "^12.0.1",
-    "stylelint": "^18.0.0",
+    "stylelint": "^18.1.0",
     "stylelint-config-alphabetical-order": "^3.0.0",
     "stylelint-config-modern": "^2.0.1",
-    "stylelint-config-standard": "^41.0.0",
+    "stylelint-config-standard": "^41.1.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.1",
-    "vite": "^8.3.5"
+    "typescript-eslint": "^8.74.0",
+    "vite": "^8.4.0"
   },
   "devEngines": {
     "runtime": {
